@@ -1,6 +1,6 @@
-name: "MegaLinter Custom Flavor: documentation"
+name: "MegaLinter Custom Flavor: ansible"
 author: "Saewyn"
-description: "MegaLinter Custom Flavor documentation"
+description: "MegaLinter Custom Flavor ansible"
 outputs:
   has_updated_sources:
     description: "0 if no source file has been updated, 1 if source files has been updated"
